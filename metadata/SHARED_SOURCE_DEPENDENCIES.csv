@@ -1,0 +1,2 @@
+package,row_id,shared_source,shared_source_path,relationship,local_package_boundary,updated
+paper-2005-04-paving-new-ground-chapter,paper-2005-04,twin-cities-historical-landuse-markov,/Users/dlev2617/Documents/Code/Agents/github-packages/_shared_sources/twin-cities-historical-landuse-markov,Uses shared Markov/GIS source subset and historical Twin Cities land-use/network source-map package.,This paper folder keeps the paper reference copy and small paper-specific workbook sidecars; the large shared source payload lives in _shared_sources.,2026-05-19 11:40:34

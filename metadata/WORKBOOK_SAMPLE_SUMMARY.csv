@@ -1,0 +1,5 @@
+copied_file,source_file,observed_size_bytes,observed_blocks,inspection_status,summary
+data/markov_database_results/original/cell_statistics_original.xls,/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Markov_database/results/cell statistics.xls,14848,32,readable,"Workbook has sheets named Sheet1-Sheet3; Sheet1 includes year columns and land-use class rows."
+data/highway_evolution_workbooks/original/metro_highway_original.xls,/Users/dlev2617/Documents/Data/~Nexus_Data/IfTheyCome/METRO HIGHWAY.xls,163840,320,readable,"Workbook sheet metrohwy has highway chronology fields including YEAR, HWY, PROGRAM, and COST."
+data/highway_evolution_workbooks/original/metrohwy2002_original.xls,/Users/dlev2617/Documents/Data/~Nexus_Data/IfTheyCome/metrohwy2002.xls,219648,432,readable,"Workbook sheet metrohwy appears to be a larger/updated highway chronology table."
+data/highway_evolution_workbooks/original/evolution_original.xls,/Users/dlev2617/Documents/Data/~Nexus_Data/IfTheyCome/evolution.xls,143872,288,readable,"Workbook includes notes and county sheets for Twin Cities highway evolution."
