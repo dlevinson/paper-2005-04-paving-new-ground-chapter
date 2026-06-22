@@ -1,5 +1,9 @@
 # Paving New Ground
 
+## Contribution
+
+This chapter uses a Markov-chain model to examine the two-way evolution of urban land use and highway networks. Twin Cities cell-level histories show how existing roads influence subsequent development and how developed land attracts later network investment, providing a probabilistic framework for forecasting coupled urban change.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2005-04`
